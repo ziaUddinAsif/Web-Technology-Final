@@ -1,20 +1,14 @@
-* {
-    box-sizing: border-box;
-}
-
 body {
+    font-family: Arial;
+    background: #f4f6f9;
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f3f6fa;
-    color: #263238;
 }
 
-/* Header */
 .header {
-    background: #1976d2;
-    color: #ffffff;
+    background: #174c72;
+    color: white;
     text-align: center;
-    padding: 20px 10px;
+    padding: 20px;
 }
 
 .header h2 {
@@ -23,102 +17,101 @@ body {
 
 .header p {
     margin: 0;
-    font-size: 14px;
-    opacity: 0.9;
 }
 
-/* Main container */
 .container {
+    width: 90%;
     max-width: 900px;
-    margin: 25px auto;
-    padding: 0 15px;
-}
-
-/* Menu tabs */
-.menu {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 20px;
-    flex-wrap: wrap;
-}
-
-.menu button {
-    flex: 1;
-    padding: 12px 15px;
-    border: 1px solid #cfd8dc;
-    background: #ffffff;
-    color: #455a64;
-    font-size: 15px;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-.menu button:hover {
-    background: #e3f2fd;
-}
-
-.menu button.active {
-    background: #1976d2;
-    border-color: #1976d2;
-    color: #ffffff;
-}
-
-/* Page card */
-.page {
-    background: #ffffff;
+    margin: 30px auto;
+    background: white;
     padding: 25px;
-    border-radius: 8px;
+    border-radius: 6px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.menu {
+    margin-bottom: 25px;
+}
+
+.menu a {
+    display: inline-block;
+    background: #174c72;
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.menu a:hover {
+    background: #12405f;
+}
+
+.menu a.active {
+    background: #2e86c1;
+}
+
+.page {
+    display: block;
 }
 
 .page h2 {
     margin-top: 0;
-    color: #1976d2;
+    color: #174c72;
 }
 
 .info {
-    background: #e3f2fd;
+    background: #e8f1f8;
     padding: 10px 14px;
-    border-radius: 6px;
+    border-radius: 4px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Arial;
     font-size: 14px;
 }
 
-/* Buttons */
-button[type="submit"],
-.page > button {
-    background: #1976d2;
-    color: #ffffff;
-    border: none;
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #174c72;
+}
+
+.error {
+    color: red;
+}
+
+.result {
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background: #174c72;
+    color: white;
     padding: 10px 20px;
-    font-size: 15px;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-button[type="submit"]:hover,
-.page > button:hover {
-    background: #1565c0;
-}
-
-table button {
-    background: #2e7d32;
-    color: #ffffff;
     border: none;
-    padding: 6px 14px;
     border-radius: 4px;
     cursor: pointer;
 }
 
-table button:hover {
-    background: #1b5e20;
-}
-
-table .cancel-btn {
-    background: #e53935;
-}
-
-table .cancel-btn:hover {
-    background: #c62828;
+button:hover {
+    background: #12405f;
 }
 
 /* Table */
@@ -131,72 +124,34 @@ table {
 th, td {
     padding: 10px;
     text-align: left;
-    border-bottom: 1px solid #e0e0e0;
+    border-bottom: 1px solid #ddd;
     font-size: 14px;
 }
 
 th {
-    background: #f5f7fa;
-    color: #455a64;
+    background: #f4f6f9;
 }
 
-tr:hover td {
-    background: #fafcff;
+table form {
+    margin: 0;
 }
 
-/* Forms */
-.form-group {
-    margin-bottom: 16px;
+table button {
+    padding: 6px 14px;
 }
 
-.form-group label {
-    display: block;
-    margin-bottom: 6px;
-    font-weight: bold;
-    font-size: 14px;
+.btn-green {
+    background: #2e7d32;
 }
 
-.form-group input,
-.form-group select,
-.form-group textarea {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #cfd8dc;
-    border-radius: 6px;
-    font-size: 14px;
-    font-family: inherit;
-    background: #ffffff;
+.btn-green:hover {
+    background: #1b5e20;
 }
 
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: #1976d2;
-    box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.15);
+.btn-red {
+    background: #e53935;
 }
 
-.error {
-    display: block;
-    margin-top: 5px;
-    color: #d32f2f;
-    font-size: 13px;
-}
-
-.result {
-    margin-top: 15px;
-    font-weight: bold;
-    color: #2e7d32;
-}
-
-/* Mobile */
-@media (max-width: 600px) {
-    .menu button {
-        flex: none;
-        width: 100%;
-    }
-
-    .page {
-        padding: 15px;
-    }
+.btn-red:hover {
+    background: #c62828;
 }
