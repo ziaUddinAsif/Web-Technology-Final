@@ -37,7 +37,7 @@ function options($list, $field) {
 </head>
 <body>
    <header class="header">
-       <h2>HealthCare - Receptionist Portal</h2>
+       <h2>HealthCare - Receptionist  Portal</h2>
        <p>Welcome to the front desk</p>
    </header>
    <div class="container">
